@@ -1,0 +1,261 @@
+Design a responsive news website UI that exactly matches the visual style, structure, colors, typography, and hierarchy of the provided Way2News reference UI, adapted professionally for desktop, tablet, and mobile screens without changing the brand identity or content flow.
+
+1️⃣ GLOBAL DESIGN SYSTEM
+
+Brand colors:
+
+Primary background: #000000 (black)
+
+Primary text: #FFFFFF (white)
+
+Accent color: #F5C518 (yellow)
+
+Secondary text: #9CA3AF (gray)
+
+Font family:
+
+Inter / Poppins / System UI
+
+Style:
+
+Clean, minimal, news-focused
+
+No gradients
+
+No glassmorphism
+
+Flat design with strong hierarchy
+
+2️⃣ RESPONSIVE BREAKPOINT STRATEGY
+
+Desktop (≥1200px) → Content centered, max-width 1200px
+
+Tablet (768px–1199px) → Slightly compressed layout
+
+Mobile (≤767px) → Same as original mobile UI
+
+⚠️ Content order must remain identical across all devices
+
+3️⃣ HEADER / NAVBAR (ALL SCREENS)
+Desktop & Tablet
+
+Full-width black header
+
+Left:
+
+Way2News logo
+
+Center:
+
+Navigation links:
+
+Home
+
+Features
+
+Blog
+
+Updates
+
+Right:
+
+Language selector (pill button)
+
+Notification icon
+
+Sticky header
+
+Thin bottom divider line
+
+Mobile
+
+Same as reference:
+
+Logo left
+
+Icons right
+
+Hamburger menu for navigation
+
+4️⃣ HERO SECTION (DESKTOP ADAPTATION)
+Layout
+
+Two-column layout on desktop:
+
+Left column:
+
+Heading:
+
+“INDIA’S #1 HYPERLOCAL SHORT NEWS APP”
+
+Subtitle text
+
+Download buttons (optional, subtle)
+
+Right column:
+
+Phone mockup carousel (same as mobile)
+
+Vertical stack on mobile (same as original)
+
+Styling
+
+Large bold heading
+
+Phone mockup centered vertically
+
+Carousel arrows visible on desktop
+
+Pagination dots below phone
+
+5️⃣ STATISTICS SECTION
+Desktop
+
+Horizontal row of 4 stat blocks
+
+Equal spacing
+
+Large yellow numbers
+
+Labels below in white
+
+Mobile
+
+Same as original stacked / compact row
+
+6️⃣ FEATURES SECTION
+Desktop
+
+Title centered
+
+Feature cards arranged in 2 or 3 column grid
+
+Each feature card:
+
+Yellow icon
+
+White title
+
+Gray description
+
+No borders
+
+Generous spacing
+
+Mobile
+
+Vertical list (same as reference)
+
+7️⃣ “READ NEWS YOU LOVE THE MOST” SECTION
+Desktop
+
+Two-column layout:
+
+Left: Text content
+
+Right: Illustration image
+
+Centered vertically
+
+Plenty of white space
+
+Mobile
+
+Text → Image (stacked)
+
+8️⃣ BLOG SECTION
+Desktop
+
+Grid layout (3 columns)
+
+Blog cards include:
+
+Image
+
+Title
+
+Description
+
+“Read More →” (yellow)
+
+Slight card elevation using spacing only (no shadows)
+
+Mobile
+
+Vertical stacked cards (same as original)
+
+9️⃣ LATEST UPDATES SECTION
+Desktop
+
+Vertical list inside a centered container
+
+Cards aligned left
+
+Image on left, text on right
+
+Compact and readable
+
+Mobile
+
+Stacked cards
+
+🔟 FOOTER (FULL WEBSITE)
+Desktop
+
+Multi-column footer:
+
+Logo & description
+
+Navigation links
+
+Legal links
+
+Social icons
+
+Black background
+
+Muted gray text
+
+Mobile
+
+Stacked footer
+
+Center-aligned content
+
+🎯 INTERACTIONS & UX
+
+Smooth scroll
+
+Hover underline on links (desktop only)
+
+Buttons scale slightly on hover
+
+Carousel auto-slide disabled by default
+
+Entire blog cards clickable
+
+⚠️ STRICT CONSTRAINTS (VERY IMPORTANT)
+
+❌ Do NOT redesign
+
+❌ Do NOT add new sections
+
+❌ Do NOT change color palette
+
+❌ Do NOT modernize UI
+
+✅ Must feel like Way2News expanded to desktop
+
+✅ Pixel-accurate spacing & hierarchy
+
+✅ Same emotional tone as original
+
+✅ OUTPUT EXPECTATION
+
+Looks identical in branding to given UI
+
+Feels native on desktop
+
+Fully responsive
+
+Clean, fast, readable
