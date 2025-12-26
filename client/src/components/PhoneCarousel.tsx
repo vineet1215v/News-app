@@ -6,10 +6,6 @@ import { cn } from "@/lib/utils";
 const screens = [
   // Abstract news feed
   "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&q=80&w=400&h=800",
-  // Breaking news alert
-  "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&q=80&w=400&h=800",
-  // Sports update
-  "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&q=80&w=400&h=800",
 ];
 
 export function PhoneCarousel() {
@@ -58,9 +54,16 @@ export function PhoneCarousel() {
                   <div className="bg-primary text-black text-[10px] font-bold px-2 py-0.5 rounded w-fit mb-2">
                     BREAKING NEWS
                   </div>
-                  <h3 className="text-white font-bold text-lg leading-tight mb-2">
-                    Global tech summit announces major breakthroughs in AI research
-                  </h3>
+                  <div className="flex items-start gap-3 mb-2">
+                    <img
+                      src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&q=80&w=400&h=800"
+                      alt="India's tech summit"
+                      className="w-12 h-12 rounded object-cover"
+                    />
+                    <h3 className="text-white font-bold text-lg leading-tight">
+                      India's tech summit announces major breakthroughs in AI research
+                    </h3>
+                  </div>
                   <div className="flex items-center gap-2 text-gray-300 text-xs">
                     <span>2 min read</span>
                     <span>•</span>

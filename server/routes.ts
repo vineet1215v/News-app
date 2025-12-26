@@ -1,5 +1,6 @@
 import type { Express } from "express";
 import type { Server } from "http";
+import passport from "passport";
 import { storage } from "./storage";
 import { api } from "@shared/routes";
 

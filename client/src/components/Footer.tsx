@@ -10,9 +10,9 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2 cursor-pointer">
               <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center text-black font-bold">
-                W2
+                PSL
               </div>
-              <span className="font-bold text-xl">Way2News</span>
+              <span className="font-bold text-xl">PSLTVNews</span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
               India's #1 Hyperlocal Short News App. Providing real-time updates from your district, mandal, and village.
@@ -65,18 +65,18 @@ export function Footer() {
               For any queries related to advertising or support, reach out to us.
             </p>
             <a 
-              href="mailto:contact@way2news.com" 
+              href="mailto:contact@PSLTVnews.com" 
               className="inline-flex items-center gap-2 text-primary hover:underline"
             >
               <Mail className="w-4 h-4" />
-              contact@way2news.com
+              contact@PSLTVnews.com
             </a>
           </div>
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-gray-500 text-xs">
-            © {new Date().getFullYear()} Way2News. All rights reserved.
+            © {new Date().getFullYear()}PSLTVNews. All rights reserved.
           </p>
           <div className="flex gap-4">
              {/* App Store badges placeholder */}

@@ -31,10 +31,10 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group cursor-pointer">
           <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-black font-black text-xl group-hover:scale-105 transition-transform">
-            W2
+            PSL
           </div>
           <span className="font-bold text-xl tracking-tight hidden sm:block">
-            Way2News
+            TV
           </span>
         </Link>
 
@@ -61,9 +61,12 @@ export function Header() {
             <Bell className="w-5 h-5 text-gray-300" />
             <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-primary rounded-full animate-pulse" />
           </button>
-          <button className="bg-primary text-black px-5 py-2 rounded-full text-sm font-bold hover:bg-primary/90 hover:scale-105 transition-all">
-            Download App
-          </button>
+          <Link href="/login" className="text-sm font-medium text-gray-300 hover:text-primary transition-colors px-3 py-2">
+            Login
+          </Link>
+          <Link href="/register" className="bg-primary text-black px-5 py-2 rounded-full text-sm font-bold hover:bg-primary/90 hover:scale-105 transition-all">
+            Register
+          </Link>
         </div>
 
         {/* Mobile Toggle */}
@@ -90,9 +93,14 @@ export function Header() {
               </a>
             ))}
             <hr className="border-white/10 my-2" />
-            <button className="w-full bg-primary text-black py-3 rounded-lg font-bold">
-              Download App
-            </button>
+            <div className="flex flex-col gap-2">
+              <Link href="/login" className="w-full text-center text-gray-300 hover:text-primary py-2 font-medium transition-colors">
+                Login
+              </Link>
+              <Link href="/register" className="w-full bg-primary text-black py-3 rounded-lg font-bold text-center">
+                Register
+              </Link>
+            </div>
           </nav>
         </div>
       )}

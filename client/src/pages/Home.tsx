@@ -146,7 +146,7 @@ export default function Home() {
       <section id="features" className="py-24 relative">
         <div className="container mx-auto px-4 lg:px-8">
           <SectionHeading 
-            title="Why Way2News?" 
+            title="Why PSLTVNews?" 
             subtitle="The only app you need to stay updated with what's happening around you."
             centered
           />

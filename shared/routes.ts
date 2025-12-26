@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { stats, features, posts } from './schema';
+import { stats, features, posts, users } from './schema';
 
 export const api = {
   stats: {
@@ -29,6 +29,48 @@ export const api = {
       }).optional(),
       responses: {
         200: z.array(z.custom<typeof posts.$inferSelect>()),
+      },
+    },
+  },
+  auth: {
+    register: {
+      method: 'POST' as const,
+      path: '/api/auth/register',
+      input: z.object({
+        username: z.string().min(3).max(50),
+        password: z.string().min(6),
+        role: z.enum(['user', 'admin', 'news_reporter']),
+      }),
+      responses: {
+        201: z.object({ message: z.string(), user: z.custom<typeof users.$inferSelect>() }),
+        400: z.object({ message: z.string() }),
+      },
+    },
+    login: {
+      method: 'POST' as const,
+      path: '/api/auth/login',
+      input: z.object({
+        username: z.string(),
+        password: z.string(),
+      }),
+      responses: {
+        200: z.object({ message: z.string(), user: z.custom<typeof users.$inferSelect>() }),
+        401: z.object({ message: z.string() }),
+      },
+    },
+    logout: {
+      method: 'POST' as const,
+      path: '/api/auth/logout',
+      responses: {
+        200: z.object({ message: z.string() }),
+      },
+    },
+    me: {
+      method: 'GET' as const,
+      path: '/api/auth/me',
+      responses: {
+        200: z.custom<typeof users.$inferSelect>(),
+        401: z.object({ message: z.string() }),
       },
     },
   },
